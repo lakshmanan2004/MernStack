@@ -63,7 +63,6 @@ export default function App(){
   const [showProfile, setShowProfile] = useState(true);
   return(
     <div className="app-container">
-      <Header title={showProfile ? "MyProfile" : "Our Products"}/>
       <Header title={showProfile ? "My Profile" : "Our Products"}/>
       
       <div className="toggle-container">
@@ -76,7 +75,6 @@ export default function App(){
       </div>
 
       <main className="main-content">
-        <button className='contact-btn' onClick={() => setShowProfile(!showProfile)}>{showProfile ? 'Products' : 'Profile'}</button>
         {showProfile ? <ProfileCard /> : <ProductList />}
       </main>
     </div>

@@ -40,7 +40,6 @@ body {
 }
 
 /* =========================================================
-   3. MAIN CONTENT CONTAINER
    3. MAIN CONTENT CONTAINER & TOGGLE BAR
    ========================================================= */
 
@@ -80,7 +79,6 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 40px 20px;
   padding: 30px 20px;
 }
 
