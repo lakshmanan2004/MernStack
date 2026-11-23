@@ -1,0 +1,170 @@
+/* =========================================================
+   1. GLOBAL RESET & PAGE LAYOUT
+   ========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f6fc;
+  color: #1e293b;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================================
+   2. HEADER COMPONENT STYLES
+   ========================================================= */
+
+.header {
+  width: 100%;
+  padding: 20px 32px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+
+.header-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e1b4b;
+}
+
+/* =========================================================
+   3. MAIN CONTENT CONTAINER
+   3. MAIN CONTENT CONTAINER & TOGGLE BAR
+   ========================================================= */
+
+.toggle-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 20px 0;
+  width: 100%;
+}
+
+.toggle-btn {
+  padding: 10px 24px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.25);
+  transition: all 0.2s ease;
+}
+
+.toggle-btn:hover {
+  background-color: #3730a3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.35);
+}
+
+.toggle-btn:active {
+  transform: translateY(0);
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  padding: 30px 20px;
+}
+
+/* =========================================================
+   4. TASK 2: PRODUCT CARDS STYLES
+   ========================================================= */
+
+/* ProductList Container: Displays cards side by side on desktop */
+.product-list {
+  display: flex;
+  flex-direction: row;      /* Places cards side by side */
+  flex-wrap: wrap;          /* Allows wrapping on mobile/smaller screens */
+  justify-content: center;  /* Centers the cards horizontally */
+  gap: 28px;                /* Spacing between cards */
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Individual ProductCard: Spacing, borders, and rounded corners */
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;    /* Card border */
+  border-radius: 16px;          /* Rounded corners */
+  padding: 20px;                /* Inner spacing */
+  width: 290px;                 /* Consistent card width */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Subtle lift on hovering over the card */
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Uniform product image sizing */
+.product-img {
+  width: 100%;
+  height: 200px;           /* Gives all images the EXACT same size */
+  object-fit: cover;       /* Prevents images from stretching or distorting */
+  border-radius: 10px;     /* Rounded corners on the image */
+  margin-bottom: 16px;
+}
+
+/* Product Name */
+.product-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+/* Product Price */
+.product-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #4f46e5;          /* Modern indigo accent */
+  margin-bottom: 20px;
+}
+
+/* Buy Now Button */
+.buy-btn {
+  width: 100%;
+  padding: 12px 20px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;     /* Rounded corners on button */
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+/* Button Hover Effects */
+.buy-btn:hover {
+  background-color: #3730a3;                    /* Darker indigo on hover */
+  transform: translateY(-2px);                  /* Button lift */
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35); /* Button glowing shadow */
+}
+
+.buy-btn:active {
+  transform: translateY(0);
+}
