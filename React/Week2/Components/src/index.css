@@ -1,0 +1,94 @@
+@import 'tailwindcss';
+
+/* =========================================================
+   TASK 1 - 5 STYLING (Vanilla CSS)
+   ========================================================= */
+
+/* Main Container: Centered on page with vertical spacing */
+.tasks-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+}
+
+/* Common Card Box for each Task */
+.task-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Small Task Badge Header */
+.task-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #4f46e5;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+/* Task 1: Heading & Welcome text */
+.portal-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.portal-desc {
+  font-size: 1rem;
+  color: #64748b;
+}
+
+/* Task 2: Course Card (Nested Card) */
+.course-card {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 260px;
+  margin-top: 10px;
+}
+
+.course-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.course-info {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.4;
+}
+
+/* Tasks 3, 4, 5: Values & Highlights */
+.value-highlight {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+/* Task 5: Product details list */
+.product-details {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.product-details span {
+  font-weight: 600;
+  color: #0f172a;
+}
