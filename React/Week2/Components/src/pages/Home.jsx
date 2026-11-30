@@ -3,6 +3,9 @@ import React from 'react'
 export const Home = () => {
   const studentName = "Lakshmanan G";
   const marks = 85;
+  const productName = "Wireless Mouse";
+  const price = 899;
+  const quantity = 2;
 
   return (
     <div className='tasks-container'>
@@ -34,9 +37,9 @@ export const Home = () => {
         <section className='task-card'>
             <span className='task-badge'>Task5 (primitive variables)</span>
             <div className="product-details">
-                <p>Product: <span>Wireless Mouse</span></p>
-                <p>Price: <span>₹800</span></p>
-                <p>Quantity: <span>2</span></p>
+                <p>Product: <span>{productName}</span></p>
+                <p>Price: <span>{`₹${price}`}</span></p>
+                <p>Quantity: <span>{quantity}</span></p>
             </div>
         </section> 
     </div>
